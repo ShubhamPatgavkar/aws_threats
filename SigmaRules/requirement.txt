@@ -1,0 +1,11 @@
+# In PowerShell
+python -m venv venv_chroma
+.\venv_chroma\Scripts\activate
+python -m pip install --upgrade pip
+pip install chromadb langchain openai
+
+# After installing Python 3.12+
+python -m venv venv_chroma
+.\venv_chroma\Scripts\activate
+pip install --upgrade pip
+pip install chromadb langchain openai PyYAML
